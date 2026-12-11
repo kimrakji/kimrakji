@@ -43,8 +43,6 @@ TypeScript   1 hr 13 mins          ▓░░░░░░░░░░░░░░
 
 #### 🛠️ Tech Stack
 
-**Languages**
-
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![uv](https://img.shields.io/badge/uv-%23DE5FE9.svg?style=flat-square&logo=uv&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -52,8 +50,8 @@ TypeScript   1 hr 13 mins          ▓░░░░░░░░░░░░░░
 
 <br/>
 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB)
+![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=flat-square&logo=vuedotjs&logoColor=%234FC08D)
 
 <br/>
 
@@ -66,6 +64,8 @@ TypeScript   1 hr 13 mins          ▓░░░░░░░░░░░░░░
 
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-%23D97757.svg?style=flat-square&logo=claudecode&logoColor=white)
 ![LangChain](https://img.shields.io/badge/langchain-%231C3C3C.svg?style=flat-square&logo=langchain&logoColor=white)
+
+![Hermes Agent](https://custom-icon-badges.demolab.com/badge/Hermes_Agent-4B3B68?style=flat-square&logo=hermes-agent)
 
 <br/>
 
