@@ -54,3 +54,7 @@ TypeScript   1 hr 13 mins          ▓░░░░░░░░░░░░░░
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
 ![Terraform](https://img.shields.io/badge/Terraform-6042BE?style=flat-square&logo=terraform&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+
+**AI Agent**
+
+![Codex](https://img.shields.io/badge/Codex-111827?style=flat-square)
